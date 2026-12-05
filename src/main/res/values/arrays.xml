@@ -12,12 +12,6 @@
         <item>1.5</item>
     </string-array>
 
-    <string-array name="app_contributor_names">
-        <item>@string/contributor_pombo</item>
-        <item>@string/contributor_isotjs</item>
-        <item>@string/contributor_joerikaiser</item>
-    </string-array>
-
     <string-array name="app_contributor_urls">
         <item>@string/contributor_pombo_url</item>
         <item>@string/contributor_isotjs_url</item>
@@ -25,30 +19,22 @@
     </string-array>
 
     <string-array name="catalogue_icon">
+        <item>@drawable/rama_fikret</item>
         <item>@drawable/rama_mako_zero</item>
         <item>@drawable/rama_txori_zero</item>
         <item>@drawable/rama_okapi_zero</item>
         <item>@drawable/rama_suri_zero</item>
-
-        <item>@drawable/rama_mako</item>
-        <item>@drawable/rama_txori</item>
-        <item>@drawable/rama_tui</item>
-        <item>@drawable/rama_teyin</item>
-        <item>@drawable/rama_okapi</item>
-        <item>@drawable/rama_jaguar</item>
+        <item>@drawable/rama_tui_zero</item>
+        <item>@drawable/rama_kedi_zero</item>
     </string-array>
 
     <string-array name="catalogue_url">
+        <item>@string/product_fikret_url</item>
         <item>@string/product_mako_zero_url</item>
         <item>@string/product_txori_zero_url</item>
         <item>@string/product_okapi_zero_url</item>
         <item>@string/product_suri_zero_url</item>
-
-        <item>@string/product_mako_url</item>
-        <item>@string/product_txori_url</item>
-        <item>@string/product_tui_url</item>
-        <item>@string/product_teyin_url</item>
-        <item>@string/product_okapi_url</item>
-        <item>@string/product_jaguar_url</item>
+        <item>@string/product_tui_zero_url</item>
+        <item>@string/product_kedi_zero_url</item>
     </string-array>
 </resources>

@@ -43,15 +43,6 @@
                 style="@style/VerticalListDivided" />
 
             <TextView
-                android:text="@string/h3_contributors"
-                style="@style/H3" />
-
-            <LinearLayout
-                android:id="@+id/contributors"
-                android:gravity="center_horizontal"
-                style="@style/VerticalListDivided" />
-
-            <TextView
                 android:text="@string/h3_apps_by_rama"
                 style="@style/H3" />
 

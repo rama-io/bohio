@@ -62,30 +62,6 @@ abstract class BohioAboutActivity : BohioActivity() {
             }
         }
 
-        val contributorsLayout = findViewById<LinearLayout>(R.id.contributors)
-        val contributorsNamesData = resources.getStringArray(R.array.app_contributor_names)
-        val contributorsUrlData = resources.getStringArray(R.array.app_contributor_urls)
-        val contributors = contributorsNamesData.zip(contributorsUrlData)
-
-        contributors.forEachIndexed { index, (name, url) ->
-            val nameTag = WdLabel(this)
-            nameTag.setText(name)
-            nameTag.setIcon(R.drawable.px_user)
-
-            val urlTag = WdLabel(this)
-            urlTag.setText(url)
-            urlTag.setIcon(R.drawable.px_github)
-
-            contributorsLayout.addView(nameTag)
-            contributorsLayout.addView(urlTag)
-
-            if (index != contributors.lastIndex) {
-                val separatorView = LayoutInflater.from(this)
-                    .inflate(R.layout.separator, contributorsLayout, false)
-                contributorsLayout.addView(separatorView)
-            }
-        }
-
         val catalogueLayout = findViewById<LinearLayout>(R.id.catalogue)
         val catalogueIconData = resources.obtainTypedArray(R.array.catalogue_icon)
         val catalogueUrlData = resources.getStringArray(R.array.catalogue_url)
